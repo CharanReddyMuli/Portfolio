@@ -12,11 +12,11 @@
                 "totalCount": 1
             },
             "repoCount": {
-                "totalCount": 17
+                "totalCount": 18
             },
             "contributionsCollection": {
                 "contributionCalendar": {
-                    "totalContributions": 512,
+                    "totalContributions": 517,
                     "weeks": [
                         {
                             "contributionDays": [
@@ -2050,6 +2050,11 @@
                             "contributionDays": [
                                 {
                                     "date": "2026-11-29",
+                                    "contributionCount": 5,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-11-30",
                                     "contributionCount": 0,
                                     "contributionLevel": "NONE"
                                 }
@@ -2170,6 +2175,63 @@
                                     "node": {
                                         "name": "TypeScript",
                                         "color": "#3178c6"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "AquaTrace",
+                        "description": null,
+                        "url": "https://github.com/CharanReddyMuli/AquaTrace",
+                        "stargazerCount": 0,
+                        "forkCount": 0,
+                        "primaryLanguage": {
+                            "name": "Python",
+                            "color": "#3572A5"
+                        },
+                        "languages": {
+                            "edges": [
+                                {
+                                    "size": 62468,
+                                    "node": {
+                                        "name": "Python",
+                                        "color": "#3572A5"
+                                    }
+                                },
+                                {
+                                    "size": 41507,
+                                    "node": {
+                                        "name": "TypeScript",
+                                        "color": "#3178c6"
+                                    }
+                                },
+                                {
+                                    "size": 381,
+                                    "node": {
+                                        "name": "HTML",
+                                        "color": "#e34c26"
+                                    }
+                                },
+                                {
+                                    "size": 353,
+                                    "node": {
+                                        "name": "Mako",
+                                        "color": "#7e858d"
+                                    }
+                                },
+                                {
+                                    "size": 281,
+                                    "node": {
+                                        "name": "Dockerfile",
+                                        "color": "#384d54"
+                                    }
+                                },
+                                {
+                                    "size": 170,
+                                    "node": {
+                                        "name": "JavaScript",
+                                        "color": "#f1e05a"
                                     }
                                 }
                             ]
@@ -2551,43 +2613,53 @@
             "languageBreakdown": [
                 {
                     "name": "Python",
-                    "percentage": 28.32,
+                    "percentage": 32.61,
                     "color": "#3572A5"
                 },
                 {
                     "name": "Java",
-                    "percentage": 25.63,
+                    "percentage": 22.09,
                     "color": "#b07219"
                 },
                 {
-                    "name": "HTML",
-                    "percentage": 15.63,
-                    "color": "#e34c26"
-                },
-                {
                     "name": "TypeScript",
-                    "percentage": 10.05,
+                    "percentage": 14.11,
                     "color": "#3178c6"
                 },
                 {
+                    "name": "HTML",
+                    "percentage": 13.52,
+                    "color": "#e34c26"
+                },
+                {
                     "name": "JavaScript",
-                    "percentage": 8.78,
+                    "percentage": 7.59,
                     "color": "#f1e05a"
                 },
                 {
                     "name": "CSS",
-                    "percentage": 7.9,
+                    "percentage": 6.81,
                     "color": "#663399"
                 },
                 {
                     "name": "Shell",
-                    "percentage": 2.81,
+                    "percentage": 2.42,
                     "color": "#89e051"
                 },
                 {
                     "name": "C++",
-                    "percentage": 0.89,
+                    "percentage": 0.76,
                     "color": "#f34b7d"
+                },
+                {
+                    "name": "Mako",
+                    "percentage": 0.05,
+                    "color": "#7e858d"
+                },
+                {
+                    "name": "Dockerfile",
+                    "percentage": 0.04,
+                    "color": "#384d54"
                 }
             ]
         },
