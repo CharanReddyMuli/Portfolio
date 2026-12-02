@@ -3,19 +3,19 @@
         "allQuestionsCount": [
             {
                 "difficulty": "All",
-                "count": 4128
+                "count": 4129
             },
             {
                 "difficulty": "Easy",
-                "count": 979
+                "count": 978
             },
             {
                 "difficulty": "Medium",
-                "count": 2154
+                "count": 2155
             },
             {
                 "difficulty": "Hard",
-                "count": 995
+                "count": 996
             }
         ],
         "matchedUser": {
@@ -28,7 +28,7 @@
             "profile": {
                 "realName": "Charan Reddy",
                 "userAvatar": "https://assets.leetcode.com/users/Charan_reddy_07/avatar_1784276231.png",
-                "ranking": 1636135
+                "ranking": 1636802
             },
             "badges": [
                 {
@@ -53,13 +53,13 @@
                     },
                     {
                         "difficulty": "Easy",
-                        "count": 77,
-                        "submissions": 156
+                        "count": 76,
+                        "submissions": 154
                     },
                     {
                         "difficulty": "Medium",
-                        "count": 30,
-                        "submissions": 63
+                        "count": 31,
+                        "submissions": 65
                     },
                     {
                         "difficulty": "Hard",
@@ -75,13 +75,13 @@
                     },
                     {
                         "difficulty": "Easy",
-                        "count": 77,
-                        "submissions": 122
+                        "count": 76,
+                        "submissions": 121
                     },
                     {
                         "difficulty": "Medium",
-                        "count": 29,
-                        "submissions": 40
+                        "count": 30,
+                        "submissions": 41
                     },
                     {
                         "difficulty": "Hard",
