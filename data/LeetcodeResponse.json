@@ -3,7 +3,7 @@
         "allQuestionsCount": [
             {
                 "difficulty": "All",
-                "count": 4129
+                "count": 4133
             },
             {
                 "difficulty": "Easy",
@@ -11,11 +11,11 @@
             },
             {
                 "difficulty": "Medium",
-                "count": 2155
+                "count": 2158
             },
             {
                 "difficulty": "Hard",
-                "count": 996
+                "count": 997
             }
         ],
         "matchedUser": {
@@ -28,7 +28,7 @@
             "profile": {
                 "realName": "Charan Reddy",
                 "userAvatar": "https://assets.leetcode.com/users/Charan_reddy_07/avatar_1784276231.png",
-                "ranking": 1638806
+                "ranking": 1639477
             },
             "badges": [
                 {
