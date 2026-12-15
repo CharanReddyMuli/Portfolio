@@ -16,7 +16,7 @@
             },
             "contributionsCollection": {
                 "contributionCalendar": {
-                    "totalContributions": 518,
+                    "totalContributions": 523,
                     "weeks": [
                         {
                             "contributionDays": [
@@ -2055,8 +2055,13 @@
                                 },
                                 {
                                     "date": "2026-12-14",
-                                    "contributionCount": 1,
+                                    "contributionCount": 6,
                                     "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-12-15",
+                                    "contributionCount": 0,
+                                    "contributionLevel": "NONE"
                                 }
                             ]
                         }
@@ -2293,21 +2298,21 @@
                         "languages": {
                             "edges": [
                                 {
-                                    "size": 38143,
+                                    "size": 56525,
                                     "node": {
                                         "name": "TypeScript",
                                         "color": "#3178c6"
                                     }
                                 },
                                 {
-                                    "size": 3372,
+                                    "size": 9448,
                                     "node": {
                                         "name": "CSS",
                                         "color": "#663399"
                                     }
                                 },
                                 {
-                                    "size": 498,
+                                    "size": 446,
                                     "node": {
                                         "name": "HTML",
                                         "color": "#e34c26"
@@ -2613,47 +2618,47 @@
             "languageBreakdown": [
                 {
                     "name": "Python",
-                    "percentage": 32.61,
+                    "percentage": 31.59,
                     "color": "#3572A5"
                 },
                 {
                     "name": "Java",
-                    "percentage": 22.09,
+                    "percentage": 21.41,
                     "color": "#b07219"
                 },
                 {
                     "name": "TypeScript",
-                    "percentage": 14.11,
+                    "percentage": 16.01,
                     "color": "#3178c6"
                 },
                 {
                     "name": "HTML",
-                    "percentage": 13.52,
+                    "percentage": 13.1,
                     "color": "#e34c26"
                 },
                 {
-                    "name": "JavaScript",
-                    "percentage": 7.59,
-                    "color": "#f1e05a"
-                },
-                {
                     "name": "CSS",
-                    "percentage": 6.81,
+                    "percentage": 7.37,
                     "color": "#663399"
                 },
                 {
+                    "name": "JavaScript",
+                    "percentage": 7.36,
+                    "color": "#f1e05a"
+                },
+                {
                     "name": "Shell",
-                    "percentage": 2.42,
+                    "percentage": 2.35,
                     "color": "#89e051"
                 },
                 {
                     "name": "C++",
-                    "percentage": 0.76,
+                    "percentage": 0.74,
                     "color": "#f34b7d"
                 },
                 {
                     "name": "Mako",
-                    "percentage": 0.05,
+                    "percentage": 0.04,
                     "color": "#7e858d"
                 },
                 {
