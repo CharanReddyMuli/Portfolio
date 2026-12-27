@@ -12,11 +12,11 @@
                 "totalCount": 1
             },
             "repoCount": {
-                "totalCount": 18
+                "totalCount": 19
             },
             "contributionsCollection": {
                 "contributionCalendar": {
-                    "totalContributions": 523,
+                    "totalContributions": 530,
                     "weeks": [
                         {
                             "contributionDays": [
@@ -1475,12 +1475,12 @@
                                 },
                                 {
                                     "date": "2026-09-15",
-                                    "contributionCount": 4,
+                                    "contributionCount": 3,
                                     "contributionLevel": "FIRST_QUARTILE"
                                 },
                                 {
                                     "date": "2026-09-16",
-                                    "contributionCount": 9,
+                                    "contributionCount": 10,
                                     "contributionLevel": "FIRST_QUARTILE"
                                 },
                                 {
@@ -2050,6 +2050,11 @@
                             "contributionDays": [
                                 {
                                     "date": "2026-12-27",
+                                    "contributionCount": 7,
+                                    "contributionLevel": "FIRST_QUARTILE"
+                                },
+                                {
+                                    "date": "2026-12-28",
                                     "contributionCount": 0,
                                     "contributionLevel": "NONE"
                                 }
@@ -2170,6 +2175,49 @@
                                     "node": {
                                         "name": "TypeScript",
                                         "color": "#3178c6"
+                                    }
+                                }
+                            ]
+                        }
+                    },
+                    {
+                        "name": "Portfolio-V2",
+                        "description": null,
+                        "url": "https://github.com/CharanReddyMuli/Portfolio-V2",
+                        "stargazerCount": 0,
+                        "forkCount": 0,
+                        "primaryLanguage": {
+                            "name": "HTML",
+                            "color": "#e34c26"
+                        },
+                        "languages": {
+                            "edges": [
+                                {
+                                    "size": 76045,
+                                    "node": {
+                                        "name": "HTML",
+                                        "color": "#e34c26"
+                                    }
+                                },
+                                {
+                                    "size": 68811,
+                                    "node": {
+                                        "name": "TypeScript",
+                                        "color": "#3178c6"
+                                    }
+                                },
+                                {
+                                    "size": 47821,
+                                    "node": {
+                                        "name": "CSS",
+                                        "color": "#663399"
+                                    }
+                                },
+                                {
+                                    "size": 414,
+                                    "node": {
+                                        "name": "JavaScript",
+                                        "color": "#f1e05a"
                                     }
                                 }
                             ]
@@ -2608,42 +2656,42 @@
             "languageBreakdown": [
                 {
                     "name": "Python",
-                    "percentage": 31.59,
+                    "percentage": 25.37,
                     "color": "#3572A5"
                 },
                 {
-                    "name": "Java",
-                    "percentage": 21.41,
-                    "color": "#b07219"
-                },
-                {
                     "name": "TypeScript",
-                    "percentage": 16.01,
+                    "percentage": 19.88,
                     "color": "#3178c6"
                 },
                 {
                     "name": "HTML",
-                    "percentage": 13.1,
+                    "percentage": 18.28,
                     "color": "#e34c26"
                 },
                 {
+                    "name": "Java",
+                    "percentage": 17.19,
+                    "color": "#b07219"
+                },
+                {
                     "name": "CSS",
-                    "percentage": 7.37,
+                    "percentage": 10.8,
                     "color": "#663399"
                 },
                 {
                     "name": "JavaScript",
-                    "percentage": 7.36,
+                    "percentage": 5.95,
                     "color": "#f1e05a"
                 },
                 {
                     "name": "Shell",
-                    "percentage": 2.35,
+                    "percentage": 1.88,
                     "color": "#89e051"
                 },
                 {
                     "name": "C++",
-                    "percentage": 0.74,
+                    "percentage": 0.59,
                     "color": "#f34b7d"
                 },
                 {
@@ -2653,7 +2701,7 @@
                 },
                 {
                     "name": "Dockerfile",
-                    "percentage": 0.04,
+                    "percentage": 0.03,
                     "color": "#384d54"
                 }
             ]
