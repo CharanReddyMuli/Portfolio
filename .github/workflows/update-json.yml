@@ -1,3 +1,4 @@
+
 name: Update Portfolio JSON
 
 on:
@@ -16,13 +17,13 @@ jobs:
 
     steps:
       # ---------------------------------------------------------
-      # Checkout Portfolio repository
+      # 1. Checkout main Portfolio repository
       # ---------------------------------------------------------
       - name: Checkout Portfolio repository
         uses: actions/checkout@v4
 
       # ---------------------------------------------------------
-      # Set up Python
+      # 2. Set up Python
       # ---------------------------------------------------------
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -30,7 +31,7 @@ jobs:
           python-version: "3.12"
 
       # ---------------------------------------------------------
-      # Install dependencies
+      # 3. Install dependencies
       # ---------------------------------------------------------
       - name: Install dependencies
         run: |
@@ -41,8 +42,7 @@ jobs:
           fi
 
       # ---------------------------------------------------------
-      # Run Python Script
-      # Uses Token 1: TOKENGITHUB
+      # 4. Run Python script
       # ---------------------------------------------------------
       - name: Run Python Script
         env:
@@ -53,7 +53,7 @@ jobs:
           python python-script/main.py
 
       # ---------------------------------------------------------
-      # Commit changes to Portfolio repository
+      # 5. Commit changes to main Portfolio repository
       # ---------------------------------------------------------
       - name: Commit updated Portfolio JSON files
         run: |
@@ -70,38 +70,90 @@ jobs:
           fi
 
       # ---------------------------------------------------------
-      # Checkout Profile README repository
-      # Uses Token 2: PROFILE_REPO_TOKEN
+      # 6. Checkout CharanReddyMuli repository
       # ---------------------------------------------------------
-      - name: Checkout profile repository
+      - name: Checkout CharanReddyMuli repository
         uses: actions/checkout@v4
         with:
-          repository: ${{ vars.REPOSITORY_NAME }}
+          repository: CharanReddyMuli/CharanReddyMuli
           token: ${{ secrets.PROFILE_REPO_TOKEN }}
-          path: second-repo
+          ref: main
+          path: repo-one
 
       # ---------------------------------------------------------
-      # Copy ONLY LeetcodeResponse.json
+      # 7. Sync COMPLETE data folder to CharanReddyMuli
       # ---------------------------------------------------------
-      - name: Copy LeetcodeResponse.json
+      - name: Sync data folder to CharanReddyMuli
         run: |
-          cp data/LeetcodeResponse.json \
-             second-repo/data/LeetcodeResponse.json
+          mkdir -p repo-one/data
+
+          rsync -av --delete data/ repo-one/data/
 
       # ---------------------------------------------------------
-      # Commit ONLY LeetcodeResponse.json
+      # 8. Commit changes to CharanReddyMuli
       # ---------------------------------------------------------
-      - name: Commit LeetcodeResponse.json to profile repository
-        working-directory: second-repo
+      - name: Commit CharanReddyMuli updates
+        working-directory: repo-one
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add data/LeetcodeResponse.json
+          git add -A data/
 
           if git diff --cached --quiet; then
-            echo "No LeetcodeResponse.json changes detected."
+            echo "No changes in CharanReddyMuli."
           else
-            git commit -m "Auto-update LeetcodeResponse.json"
+            git commit -m "Auto-sync portfolio data"
             git push origin main
           fi
+
+      # ---------------------------------------------------------
+      # 9. Checkout Portfolio-V2 repository
+      # ---------------------------------------------------------
+      - name: Checkout Portfolio-V2 repository
+        uses: actions/checkout@v4
+        with:
+          repository: CharanReddyMuli/Portfolio-V2
+          token: ${{ secrets.PROFILE_REPO_TOKEN }}
+          ref: main
+          path: repo-two
+
+      # ---------------------------------------------------------
+      # 10. Sync COMPLETE data folder to Portfolio-V2
+      # ---------------------------------------------------------
+      - name: Sync data folder to Portfolio-V2
+        run: |
+          mkdir -p repo-two/data
+
+          rsync -av --delete data/ repo-two/data/
+
+      # ---------------------------------------------------------
+      # 11. Commit changes to Portfolio-V2
+      # ---------------------------------------------------------
+      - name: Commit Portfolio-V2 updates
+        working-directory: repo-two
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add -A data/
+
+          if git diff --cached --quiet; then
+            echo "No changes in Portfolio-V2."
+          else
+            git commit -m "Auto-sync portfolio data"
+            git push origin main
+          fi
+
+      # ---------------------------------------------------------
+      # 12. Completed
+      # ---------------------------------------------------------
+      - name: Sync Summary
+        run: |
+          echo "================================"
+          echo "Portfolio JSON update completed"
+          echo "================================"
+          echo "Source: Portfolio"
+          echo "Synced: CharanReddyMuli"
+          echo "Synced: Portfolio-V2"
+          echo "================================"
